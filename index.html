@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yizhang Cao</title>
+<meta name="description" content="Yizhang Cao: M.S. in Computer Science, Northeastern University. Research on trustworthy reasoning in large language models and chain-of-thought monitoring.">
+<style>
+  :root {
+    --text: #1f2328;
+    --muted: #59636e;
+    --accent: #1a5fb4;
+    --rule: #d8dee4;
+    --bg: #ffffff;
+    --mono: ui-monospace, "SFMono-Regular", "Cascadia Code", Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --text: #e6edf3;
+      --muted: #9198a1;
+      --accent: #6cb6ff;
+      --rule: #30363d;
+      --bg: #0d1117;
+    }
+  }
+  body { border-top: 4px solid var(--accent); }
+  h2 { font-family: var(--mono); font-size: 0.95rem !important; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); }
+  .links a { font-family: var(--mono); font-size: 0.95rem; }
+  .links a::before { content: "→ "; opacity: 0.6; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 16.5px;
+    line-height: 1.6;
+  }
+  main { max-width: 780px; margin: 0 auto; padding: 56px 24px 64px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  header { display: flex; gap: 36px; align-items: center; margin-bottom: 40px; }
+  header img { width: 170px; height: 170px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+  h1 { font-size: 2rem; margin: 0 0 4px; font-weight: 600; letter-spacing: -0.01em; }
+  .role { color: var(--muted); margin: 0 0 12px; }
+  .links { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  .email { color: var(--muted); margin: 10px 0 0; font-size: 0.95rem; }
+
+  h2 {
+    font-size: 1.15rem; font-weight: 600; margin: 40px 0 14px;
+    padding-bottom: 6px; border-bottom: 1px solid var(--rule);
+  }
+  p { margin: 0 0 14px; }
+
+  .pub-title { font-weight: 600; }
+  .pub-authors, .pub-venue { margin: 2px 0; }
+  .pub-venue { color: var(--muted); font-size: 0.95rem; }
+  .pub-summary { margin-top: 8px; }
+  .note { color: var(--muted); font-size: 0.9rem; }
+
+  .item { margin-bottom: 18px; }
+  .item-head { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .item-head strong { font-weight: 600; }
+  .date { color: var(--muted); font-size: 0.95rem; white-space: nowrap; }
+  .item p { margin: 4px 0 0; }
+
+  footer { margin-top: 56px; color: var(--muted); font-size: 0.85rem; }
+
+  @media (max-width: 600px) {
+    main { padding-top: 36px; }
+    header { flex-direction: column; align-items: flex-start; gap: 20px; }
+    header img { width: 130px; height: 130px; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <img src="photo.jpg" alt="Photo of Yizhang Cao">
+  <div>
+    <h1>Yizhang Cao</h1>
+    <p class="role">M.S. in Computer Science, Northeastern University</p>
+    <ul class="links">
+      <li><a href="cv.pdf">CV</a></li>
+      <li><a href="https://github.com/YizhangCao">GitHub</a></li>
+      <li><a href="#publications">Publications</a></li>
+    </ul>
+    <p class="email">caoyizhang1202 [at] gmail [dot] com</p>
+  </div>
+</header>
+
+<section>
+  <h2>About</h2>
+  <p>I'm a Master's student in Computer Science at Northeastern University in Oakland, finishing in December 2026. I'm applying to Ph.D. programs for Fall 2027.</p>
+  <p>My research is on trustworthy reasoning in large language models. People often read a model's chain of thought as an account of how it got to its answer, and there is growing interest in using that text for oversight. I want to know when that reading holds up, and how to evaluate the tools that depend on it. Right now I work on chain-of-thought prefix monitors, which read the start of a reasoning trace and try to predict where it will end.</p>
+  <p>I have also worked in industry. At VisionX I deployed and extended AlphaFin, a financial LLM framework, and at AC Future &amp; Technology I built parts of a payment system with real-time facial recognition. I received my B.S. in Computer Science from Cal State LA in 2024.</p>
+</section>
+
+<section>
+  <h2>Research Interests</h2>
+  <p>Trustworthy LLM reasoning · Chain-of-thought monitoring · Evaluation of LLMs and oversight tools · Natural language processing</p>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <div class="item">
+    <div class="pub-title">When Is a Resampling Ceiling a Ceiling? Bounds and Alarm Timing for Chain-of-Thought Prefix Monitors</div>
+    <div class="pub-authors"><strong>Yizhang Cao</strong>*, Yian Zhou*, Rasika Bhalerao</div>
+    <div class="pub-venue">Preprint, Dec. 2026. To be submitted to TMLR. &nbsp;<span class="note">*Equal contribution</span></div>
+    <p class="pub-summary">Recent work judges prefix monitors against a ceiling estimated by resampling: draw several continuations from the same prefix and treat their agreement with the outcome as the best any monitor could do. We show this is an upper bound only under an assumption that cutting a trace partway through breaks, that estimates from a finite number of continuations are biased low, and how to score monitors so the bound holds. We also check whether monitors raise their alarm before the point of no return.</p>
+    <p class="note">arXiv link coming soon.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="item">
+    <div class="item-head"><span><strong>Data Science Engineer</strong>, VisionX</span><span class="date">Dec. 2024 – May 2025</span></div>
+    <p>Deployed AlphaFin (ChatGLM2-6B with LoRA and retrieval over market, news, and company-report data) on A100 servers and reproduced its reported 30.8% annualized return in backtesting. Built a new training set from three years of price and financial-report data and fine-tuned the model with LoRA; it reached 87% on the project's financial Q&amp;A evaluation.</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><span><strong>AI Engineer</strong>, AC Future &amp; Technology</span><span class="date">Nov. 2024 – Apr. 2025</span></div>
+    <p>Built Flask and MongoDB services for AIPAY, a digital payment system with biometric verification and real-time facial recognition, demonstrated at CES 2025.</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><span><strong>Research Assistant</strong>, Cal State LA (with Dr. John Tran)</span><span class="date">Aug. 2023 – Jun. 2024</span></div>
+    <p>Worked on an LLM-based conversational application for behavioral-cognition research and on a full-stack LLM toolkit. Presented the project at the CSULA Annual Research Conference in April 2024; it won first prize in the campus software design competition.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="item">
+    <div class="item-head"><span><strong>Northeastern University</strong>, M.S. in Computer Science</span><span class="date">Dec. 2026</span></div>
+    <p>GPA 3.95/4.0</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><span><strong>California State University, Los Angeles</strong>, B.S. in Computer Science</span><span class="date">May 2024</span></div>
+  </div>
+</section>
+
+<footer>Last updated December 2026.</footer>
+
+</main>
+</body>
+</html>
